@@ -9,10 +9,10 @@ Construindo ferramentas de segurança ofensiva e defensiva do zero para aprender
 
 | Projeto | Descrição | Stack |
 |---------|-----------|-------|
-| [WebScan](https://github.com/SEU_USER/webscan) | Scanner de XSS, SQLi e headers de segurança | Python · Scapy · Flask |
-| [NetAnalyzer](https://github.com/SEU_USER/netanalyzer) | Analisador de pacotes TCP/UDP/DNS em tempo real | Python · Scapy · Flask |
-| [NetGuard IDS](https://github.com/SEU_USER/ids) | IDS com detecção de port scan, brute force e flood | Python · Scapy · Flask |
-| [MalwareDetector](https://github.com/SEU_USER/malwaredetector) | Análise estática: hash, strings, entropia, macros | Python · Flask |
+| [WebScan](https://github.com/joaovictorsdev/webscan) | Scanner de XSS, SQLi e headers de segurança | Python · Scapy · Flask |
+| [NetAnalyzer](https://github.com/joaovictorsdev/netanalyzer) | Analisador de pacotes TCP/UDP/DNS em tempo real | Python · Scapy · Flask |
+| [NetGuard IDS](https://github.com/joaovictorsdev/ids) | IDS com detecção de port scan, brute force e flood | Python · Scapy · Flask |
+| [MalwareDetector](https://github.com/joaovictorsdev/malwaredetector) | Análise estática: hash, strings, entropia, macros | Python · Flask |
 
 ---
 
